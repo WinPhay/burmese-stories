@@ -26,3 +26,4 @@ Cycle settings regularly (forest, village, river, lake, mountain, farmland, city
 | **မုန်လာဥခင်းနှင့် သစ်တောအစွန်** | Wild carrot meadow & burrow | Sunny clover glade, wildflower patches, sandy burrow edge | `BS-017` | `children` |
 | **တောင်ခြေရွာကလေးနှင့် အိုနိဂါရှီးမား ဘီလူးကျွန်း** | Japanese foothills & Ogre Island (Onigashima) | Misty mountain village, flowing stream, crashing sea coast, fortified stone fortress | `BS-018` | `folklore` |
 | **မန္တလေးမြို့စွန် ဘုရားပွဲတော် ရုပ်သေးစင်ကြီး** | Traditional Mandalay puppet pavilion & pagoda festival | Velvet stage curtains, flickering oil lamps, backstage crossbars, sudden monsoon gale | `BS-019` | `folklore` |
+| **ဧရာဝတီမြစ်လယ် သီတင်းကျွတ်မြူခိုးများနှင့် ပုဂံဆိပ်ကမ်း** | Major river & morning fog | Luminous milky-white autumn mist, swirling river currents, traditional cargo boat, distant sunny sandbank | `BS-020` | `folklore` |

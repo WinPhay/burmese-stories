@@ -38,3 +38,5 @@ Vary character types across human, animal, celestial, nature, robotic, and imagi
 | **ကိုလှိုင်** | Ko Hlaing | Human (Apprentice Puppeteer / Youth) | Passionate, trembling wrist, empathetic, expressive | `BS-019` | `folklore` |
 | **ဦးတင်အောင်** | U Tin Aung | Human (Master Puppeteer / Elder) | Pragmatic, experienced, discerning, supportive | `BS-019` | `folklore` |
 | **မောင်ဝင်း** | Maung Win | Human (Apprentice Puppeteer / Youth) | Steady-handed, precise, proud, observant | `BS-019` | `folklore` |
+| **မောင်ထွန်း** | Maung Htun | Human (Apprentice Boatman / Youth) | Anxious, overwhelmed by fog, conscientious, observant | `BS-020` | `folklore` |
+| **ဦးရွှေအေး** | U Shwe Aye | Human (Master Boatman / Elder) | Calm, weathered, cheroot-smoking, grounded, pragmatic | `BS-020` | `folklore` |
