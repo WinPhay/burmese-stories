@@ -40,3 +40,6 @@ Vary character types across human, animal, celestial, nature, robotic, and imagi
 | **မောင်ဝင်း** | Maung Win | Human (Apprentice Puppeteer / Youth) | Steady-handed, precise, proud, observant | `BS-019` | `folklore` |
 | **မောင်ထွန်း** | Maung Htun | Human (Apprentice Boatman / Youth) | Anxious, overwhelmed by fog, conscientious, observant | `BS-020` | `folklore` |
 | **ဦးရွှေအေး** | U Shwe Aye | Human (Master Boatman / Elder) | Calm, weathered, cheroot-smoking, grounded, pragmatic | `BS-020` | `folklore` |
+| **သဇင်** | Thazin | Human (Stationery shop helper / Youth) | Neat, eager to help, fearful of scolding, honest at turning point | `BS-021` | `contemporary` |
+| **ဒေါ်လေးမြ** | Daw Lay Mya | Human (Stationery & print shopkeeper / Aunt) | Organized, calm in crisis, pragmatic, supportive | `BS-021` | `contemporary` |
+| **ဦးကျော်စွာ** | U Kyaw Swar | Human (Neighborhood customer / Elder) | Punctual, trusting, practical | `BS-021` | `contemporary` |
