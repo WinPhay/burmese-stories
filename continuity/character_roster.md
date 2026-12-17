@@ -42,4 +42,7 @@ Vary character types across human, animal, celestial, nature, robotic, and imagi
 | **ဦးရွှေအေး** | U Shwe Aye | Human (Master Boatman / Elder) | Calm, weathered, cheroot-smoking, grounded, pragmatic | `BS-020` | `folklore` |
 | **သဇင်** | Thazin | Human (Stationery shop helper / Youth) | Neat, eager to help, fearful of scolding, honest at turning point | `BS-021` | `contemporary` |
 | **ဒေါ်လေးမြ** | Daw Lay Mya | Human (Stationery & print shopkeeper / Aunt) | Organized, calm in crisis, pragmatic, supportive | `BS-021` | `contemporary` |
+| **သော်တာ** | Thaw Tar | Human (Grade-4 pupil / Youth) | Shy, eager, hesitant to ask, observant | `BS-022` | `children` |
+| **ဆရာမ ဒေါ်မေနွယ်** | Daw May Nwe | Human (School teacher / Adult) | Patient, calm, supportive | `BS-022` | `children` |
+| **လင်းလင်း** | Lin Lin | Human (Classmate / Youth) | Friendly, curious, encouraging | `BS-022` | `children` |
 | **ဦးကျော်စွာ** | U Kyaw Swar | Human (Neighborhood customer / Elder) | Punctual, trusting, practical | `BS-021` | `contemporary` |

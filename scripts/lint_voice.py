@@ -9,6 +9,7 @@ Checks:
 4. English translation calques & abstract nominalization (-မှု/-ခြင်း) density
 5. Dialogue preachiness & multi-sentence monologue length
 6. Structure (## သင်ခန်းစာ length)
+7. Burmese Reference Pack checks: dictionary spelling (သတ်ပုံ), spoken-register mixing, collocation ban-list, and Zawgyi check
 """
 
 import argparse
@@ -41,6 +42,45 @@ CALQUE_PHRASES = [
     "ကနေတစ်ဆင့်", "မှတစ်ဆင့်", "မည်သည့်အခါမျှ", "လက်တုန်သမား",
     "အဓိပ္ပာယ်ရှိသော", "နေရာတိုင်းနဲ့ မကိုက်ညီ",
     "လုပ်ဆောင်ခဲ့", "ဖြစ်ပေါ်လာ", "အတွက်ကြောင့်", "ကြောက်သမား"
+]
+# Sourced from burmese-reference-pack (07-spelling.md & 06-collocations.md)
+WRONG_SPELLING = {
+    "မနက်ဖန်": "မနက်ဖြန်", "ဘေးဥပါဒ်": "ဘေးဥပဒ်", "အာရုဏ်ဦး": "အရုဏ်ဦး",
+    "ဒါဏ်ကြေး": "ဒဏ်ကြေး", "အနာဂါတ်": "အနာဂတ်", "ဟေမာန်": "ဟေမန်",
+    "သာမာန်": "သာမန်", "စကြာဝဠာ": "စကြဝဠာ", "ရလာဒ်": "ရလဒ်",
+    "စံပါယ်ပန်း": "စံပယ်ပန်း", "လှည်းယာဉ်": "လှည်းယဉ်", "နှုတ်ထွက်": "နုတ်ထွက်",
+    "နေ့လည်": "နေ့လယ်", "ရာနှုံး": "ရာနှုန်း", "ရန်ညှိုး": "ရန်ငြိုး",
+    "တုန့်ပြန်": "တုံ့ပြန်", "ရုတ်သိမ်း": "ရုပ်သိမ်း", "စီစစ်": "စိစစ်",
+    "ရှုပ်ချ": "ရှုတ်ချ", "ရှုတ်ထွေး": "ရှုပ်ထွေး", "ဂတိဂဝတ်": "ကတိကဝတ်",
+    "ချက်ခြင်း": "ချက်ချင်း", "ပရိတ်သတ်": "ပရိသတ်", "ဂရုဏာ": "ကရုဏာ",
+    "ညှင်သာ": "ညင်သာ", "သံဓိဋ္ဌာန်": "သန္နိဋ္ဌာန်", "အမှီလိုက်": "အမီလိုက်",
+    "အခန်းအနား": "အခမ်းအနား", "ရံပုံငွေ": "ရန်ပုံငွေ", "ကထဲက": "ကတည်းက",
+    "ချစ်ကုတ်": "ခြစ်ကုတ်", "ချိုးခြံ": "ခြိုးခြံ",
+}
+BANNED_COLLOCATIONS = [
+    ("ခပ်တိုးတိုး ပြုံး", "ညင်ညင်သာသာ ပြုံး"),
+    ("ခပ်ဖွဖွ ပြုံး", "ညင်ညင်သာသာ ပြုံး"),
+    ("ဂျိန်းခနဲ စိမ့်ထွက်", "တစက်စက် စိမ့်ထွက်"),
+    ("ခပ်တိုးတိုး တက်လာ", "တရိပ်ရိပ် တက်လာ / တစိမ့်စိမ့် တက်လာ"),
+    ("မာတောင့်တောင့် ထိုးသွတ်", "ကျပ်ကျပ် ထိုး"),
+    ("ဖျစ်ခနဲ ပုတ်ခတ်", "လှပ်ခနဲ လှပ်ခနဲ / တငြိမ့်ငြိမ့်"),
+    ("တဝေါဝေါ လက်", "တလက်လက် လင်း"),
+    ("ပန်းပန်းကြီး ကိုင်ထား", "နွမ်းလျစွာ / ပင်ပန်းစွာ ကိုင်ထား"),
+    ("အသက်ရှူတရှဲရှဲ", "ရှုးရှုးရှဲရှဲ / ဟောဟောဟဲဟဲ"),
+    ("ထုံးထုံးတိတိ", "တိတိကျကျ"),
+    ("ရင်သက်သက်သာသာ", "စိတ်အေးလက်အေး"),
+    ("မာတောင့်တောင့် ဖြစ်သွား", "တင်းကျပ်သွား"),
+    ("အေးမြကြည်လင်စွာ", "plain sensory verb"),
+    ("လန်းဆန်းတောက်ပစွာ", "plain sensory verb"),
+]
+REGISTER_MIX_MARKERS = [
+    (r"၏(?:\s|$|[\u1000-\u109f])", "၏", "ရဲ့ (or drop)"),
+    (r"ယခု(?:\s|$|[\u1000-\u109f])", "ယခု", "အခု"),
+    (r"ယနေ့(?:\s|$|[\u1000-\u109f])", "ယနေ့", "ဒီနေ့"),
+    (r"သော်လည်း", "သော်လည်း", "ပေမယ့်"),
+    (r"ထို့ကြောင့်", "ထို့ကြောင့်", "ဒါကြောင့်"),
+    (r"(?:^|\n)ထိုစဉ်", "ထိုစဉ် (paragraph starter)", "အဲဒီအချိန်မှာ"),
+    (r"(?:^|\n)ထို့နောက်", "ထို့နောက် (paragraph starter)", "ပြီးတော့"),
 ]
 
 
@@ -159,6 +199,25 @@ def audit_story(md_path):
             moral_sentences = [s for s in moral_text.split("။") if s.strip()]
             if len(moral_sentences) > 4:
                 warnings.append(f"Moral section is long ({len(moral_sentences)} sentences). Style standard prefers <= 3 punchy sentences.")
+
+    # 7. Burmese Reference Pack checks: Unicode order (Zawgyi), spelling, collocations, register mixing
+    if re.search(r"(?:^|\s)\u1031", clean):
+        issues.append("Possible Zawgyi-ordered pre-base vowel (\\u1031 before consonant); Unicode only.")
+
+    for wrong, correct in WRONG_SPELLING.items():
+        # Guard killer-ended stems (e.g. နေ့လည်) against matching visarga-suffixed words (နေ့လည်း)
+        pattern = re.escape(wrong) + (r"(?!\u1038)" if wrong.endswith("\u103a") else "")
+        if re.search(pattern, clean):
+            issues.append(f"Misspelling '{wrong}' -> '{correct}' (burmese-reference-pack 07-spelling.md).")
+
+    for bad_colloc, fix in BANNED_COLLOCATIONS:
+        if bad_colloc in clean:
+            warnings.append(f"Unnatural collocation '{bad_colloc}' -> prefer '{fix}' (06-collocations.md).")
+
+    narrative_clean, _ = split_sentences(narrative_body)
+    for pat, label, repl in REGISTER_MIX_MARKERS:
+        if re.search(pat, narrative_clean):
+            warnings.append(f"Formal marker '{label}' in spoken narrative -> prefer '{repl}' (01-register-conversion.md).")
 
     return {
         "slug": slug,
