@@ -46,3 +46,5 @@ Vary character types across human, animal, celestial, nature, robotic, and imagi
 | **ဆရာမ ဒေါ်မေနွယ်** | Daw May Nwe | Human (School teacher / Adult) | Patient, calm, supportive | `BS-022` | `children` |
 | **လင်းလင်း** | Lin Lin | Human (Classmate / Youth) | Friendly, curious, encouraging | `BS-022` | `children` |
 | **ဦးကျော်စွာ** | U Kyaw Swar | Human (Neighborhood customer / Elder) | Punctual, trusting, practical | `BS-021` | `contemporary` |
+| **ဖိုးညို** | Phoe Nyo | Animal (Brown squirrel) | Hoarding, quick, humbled, generous after lesson | `BS-023` | `children` |
+| **ရွှေဝါနှင့် မီးခိုး** | Shwe War & Mee Kho | Animals (Sparrow couple) | Gentle, forgiving, cooperative, helpful | `BS-023` | `children` |
