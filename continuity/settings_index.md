@@ -29,3 +29,4 @@ Cycle settings regularly (forest, village, river, lake, mountain, farmland, city
 | **ဧရာဝတီမြစ်လယ် သီတင်းကျွတ်မြူခိုးများနှင့် ပုဂံဆိပ်ကမ်း** | Major river & morning fog | Luminous milky-white autumn mist, swirling river currents, traditional cargo boat, distant sunny sandbank | `BS-020` | `folklore` |
 | **မိုးရွာသော စနေနေ့မနက် ရပ်ကွက်စာရေးကိရိယာနှင့် မိတ္တူဆိုင်** | Urban neighborhood shop & monsoon morning | Warm fluorescent light, fresh ink scent, cream cardstock, rainy street outside glass door | `BS-021` | `contemporary` |
 | **မိုးဦးရာသီ ရွာဦးမူလတန်းကျောင်း စာသင်ခန်းနှင့် ကျောင်းခြံ** | Village primary school classroom & schoolyard | Early monsoon rain on tin roof, wet schoolyard, mango tree shade, chalkboard division lesson | `BS-022` | `children` |
+| **ဘုရားကုန်းဘေးက မန်ကျည်းပင်အိုကြီးနှင့် သစ်ခေါင်း** | Pagoda hill tamarind tree & hollow | Autumn wind, sweet ripe tamarind pods, narrow high tree hollow, golden morning light | `BS-023` | `children` |
